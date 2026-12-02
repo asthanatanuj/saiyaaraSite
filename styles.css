@@ -2595,15 +2595,16 @@ section, .committee { scroll-margin-top: 94px; }
 .committee-heading h2 { font-size: clamp(30px,3.4vw,44px); }
 .committee-number { display: block; margin-bottom: 10px; color: #c45d20; font-size: 13px; font-weight: 800; }
 .committee-count { color: #7c8995; font-size: 11px; font-weight: 800; letter-spacing: .1em; white-space: nowrap; }
-.committee-photo { position: relative; height: auto; aspect-ratio: 3 / 2; margin: 0 0 22px; overflow: hidden; border-radius: 8px; background: #d7dfe5; }
-.committee-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
-.committee#registration-chairs .committee-photo img { object-position: center 20%; }
-.committee#hospitality-chairs .committee-photo { aspect-ratio: 3 / 2; background: linear-gradient(rgba(9,26,45,.32),rgba(9,26,45,.32)),url('images/board/hospitality-chairs.jpg') center 45% / cover; }
-.committee#hospitality-chairs .committee-photo img { position: relative; z-index: 1; object-fit: contain; object-position: center; }
-.committee#head-liaisons .committee-photo img { object-position: center 62%; }
+.committee-photo { position: relative; height: auto; aspect-ratio: 2 / 1; margin: 0 0 22px; overflow: hidden; border-radius: 8px; background: #d7dfe5; }
+.committee-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
+.committee#registration-chairs .committee-photo img { object-position: center 40%; }
+.committee#hospitality-chairs .committee-photo { aspect-ratio: 2 / 1; background: linear-gradient(rgba(9,26,45,.36),rgba(9,26,45,.36)),url('images/board/hospitality-chairs.jpg') center 42% / cover; }
+.committee#hospitality-chairs .committee-photo img { position: absolute; z-index: 1; top: 50%; left: 50%; width: auto; height: 135%; object-fit: contain; object-position: center; transform: translate(-50%,-48%); }
+.committee#head-liaisons .committee-photo img { object-position: center 45%; }
 .committee#logistics-chairs .committee-photo { height: 410px; aspect-ratio: auto; }
 .committee#logistics-chairs .committee-photo img { object-position: center top; }
-.committee#mdpr .committee-photo img { object-position: center 62%; }
+.committee#mdpr .committee-photo img { object-position: center 42%; }
+.committee#social-chairs .committee-photo img { object-position: center 22%; }
 .committee-photo::after { content: ''; position: absolute; inset: 55% 0 0; background: linear-gradient(transparent,rgba(5,17,31,.7)); pointer-events: none; }
 .committee-photo figcaption { position: absolute; z-index: 2; left: 22px; bottom: 20px; color: white; font-family: 'Manrope',sans-serif; font-size: 19px; font-weight: 700; }
 .team-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
